@@ -1,0 +1,5 @@
+org\mockito\repository\Repository.class
+org\mockito\models\Examen.class
+org\mockito\services\Service.class
+org\mockito\services\ServiceImpl.class
+org\mockito\repository\RepositoryImpl.class
